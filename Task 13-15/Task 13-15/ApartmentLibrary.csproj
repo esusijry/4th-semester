@@ -42,6 +42,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Apartment.cs" />
+    <Compile Include="CentralHeating.cs" />
+    <Compile Include="GasHeating.cs" />
     <Compile Include="ElectricityMeterType.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
