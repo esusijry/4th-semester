@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ApartmentLibrary
 {
-    public class Apartment
+    public class Apartment : IComparable<Apartment>
     {
         public int Number { get; }
 
@@ -46,6 +46,10 @@ namespace ApartmentLibrary
                 info[1] = $"Телефон: {PhoneNumber}, ХВС: {ColdWater}, ГВС: {HotWater}, День: {ElectricityReadings[0]}, Ночь: {ElectricityReadings[1]}";
 
             return info;
+        }
+        public int CompareTo(Apartment other)
+        {
+            return Number.CompareTo(other.Number);
         }
     }
 }
